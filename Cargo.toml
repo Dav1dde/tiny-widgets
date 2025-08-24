@@ -1,0 +1,17 @@
+[package]
+name = "tiny-widgets"
+version = "0.1.0"
+authors = ["David Herberth <github@dav1d.de>"]
+description = "Tiny widgets is a toolkit for pixel perfect UIs, ideal for embedded and tiny LCDs."
+license = "MIT"
+categories = ["asynchronous", "embedded", "no-std", "gui"]
+repository = "https://github.com/Dav1dde/tiny-widgets"
+edition = "2024"
+rust-version = "1.89"
+
+
+[dependencies]
+
+
+[dev-dependencies]
+insta = "1.43"
