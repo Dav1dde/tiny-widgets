@@ -16,3 +16,5 @@ Tiny Widgets
 [docsrs-url]: https://docs.rs/tiny-widgets
 
 Tiny widgets is a toolkit for pixel perfect UIs, ideal for embedded and tiny LCDs.
+
+Currently requires nightly and is heavily work in progress. You should probably not use this.
